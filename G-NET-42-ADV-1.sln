@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "G-NET-42-ADV-1", "G-NET-42-ADV-1\G-NET-42-ADV-1.csproj", "{1691ABA5-E930-4E74-A934-98210B60DECE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1691ABA5-E930-4E74-A934-98210B60DECE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1691ABA5-E930-4E74-A934-98210B60DECE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1691ABA5-E930-4E74-A934-98210B60DECE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1691ABA5-E930-4E74-A934-98210B60DECE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {00C5A448-79DB-4CCA-B461-5AA7A89DAF16}
+	EndGlobalSection
+EndGlobal
